@@ -1,21 +1,21 @@
 {
   "qq_number": "3237308536",
   "group_number": "1018085473",
-  "updated_at": "2026-12-18T02:19:04+00:00",
+  "updated_at": "2026-12-18T02:19:18+00:00",
   "skins": [
-    {
-      "name": "妄の蜂蜜小熊脆脆",
-      "file": "妄_蜂蜜小熊脆脆.bds",
-      "thumb": "妄_蜂蜜小熊脆脆.bds_py_26_light_thumb.png",
-      "full": "妄_蜂蜜小熊脆脆.bds_py_26_light_thumb.png",
-      "file_id": "52215946"
-    },
     {
       "name": "妄の蜂蜜小熊闷闷",
       "file": "妄_蜂蜜小熊闷闷.bds",
       "thumb": "妄_蜂蜜小熊闷闷.bds_py_26_light_thumb.png",
       "full": "妄_蜂蜜小熊闷闷.bds_py_26_light_thumb.png",
       "file_id": "52551905"
+    },
+    {
+      "name": "妄の蜂蜜小熊脆脆",
+      "file": "妄_蜂蜜小熊脆脆.bds",
+      "thumb": "妄_蜂蜜小熊脆脆.bds_py_26_light_thumb.png",
+      "full": "妄_蜂蜜小熊脆脆.bds_py_26_light_thumb.png",
+      "file_id": "52215946"
     }
   ]
 }
